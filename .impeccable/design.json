@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-25T23:44:00+05:30",
+  "title": "Design System: Complaint Desk",
+  "extensions": {
+    "colorMeta": {
+      "paper-canvas": {
+        "role": "surface",
+        "displayName": "Archival Paper",
+        "canonical": "#F7F5F0",
+        "tonalRamp": ["#24211D", "#3F3B34", "#5F594E", "#847D70", "#A9A396", "#CEC9BE", "#E7E4DC", "#F7F5F0"]
+      },
+      "ledger-surface": {
+        "role": "surface",
+        "displayName": "Ledger Sheet",
+        "canonical": "#FFFFFF",
+        "tonalRamp": ["#222624", "#404643", "#606864", "#848C88", "#A8B0AC", "#CCD1CE", "#EAEDEB", "#FFFFFF"]
+      },
+      "folio-tint": {
+        "role": "surface",
+        "displayName": "Folio Tint",
+        "canonical": "#EDEAE2",
+        "tonalRamp": ["#26231D", "#443E35", "#655E50", "#89806F", "#ABA393", "#CBC5B8", "#E3DFD6", "#EDEAE2"]
+      },
+      "ink-primary": {
+        "role": "neutral",
+        "displayName": "Registrar Ink",
+        "canonical": "#1B2420",
+        "tonalRamp": ["#1B2420", "#2A3631", "#3D4C45", "#54655D", "#72827B", "#98A59F", "#C5CDC9", "#EAECEB"]
+      },
+      "library-pine": {
+        "role": "primary",
+        "displayName": "Library Pine",
+        "canonical": "#17332C",
+        "tonalRamp": ["#0F241F", "#17332C", "#214A40", "#2F6658", "#478575", "#72A698", "#A8CBC2", "#E2ECE8"]
+      },
+      "sidebar-pine": {
+        "role": "primary",
+        "displayName": "Sidebar Pine",
+        "canonical": "#132924",
+        "tonalRamp": ["#0B1A16", "#132924", "#1C3B33", "#285449", "#3B7062", "#619285", "#96B9B0", "#DCE8E5"]
+      },
+      "burnished-terracotta": {
+        "role": "secondary",
+        "displayName": "Burnished Terracotta",
+        "canonical": "#A64B2A",
+        "tonalRamp": ["#451C0E", "#6E2E18", "#8B3D21", "#A64B2A", "#C46B49", "#D79277", "#E8BFAD", "#F7E9E2"]
+      },
+      "status-pending-accent": {
+        "role": "semantic",
+        "displayName": "Ochre Amber (PENDING)",
+        "canonical": "#A86A12",
+        "tonalRamp": ["#4A2C03", "#7C4A0A", "#A86A12", "#C78626", "#D9A44D", "#E5C07B", "#F2DCAC", "#FBF0D9"]
+      },
+      "status-submitted-accent": {
+        "role": "semantic",
+        "displayName": "Steel Ink (SUBMITTED)",
+        "canonical": "#2D6F96",
+        "tonalRamp": ["#112F42", "#1E4D6B", "#2D6F96", "#468EB8", "#6EAAC9", "#98C5DA", "#C4DFEC", "#E2EFF6"]
+      },
+      "status-progress-accent": {
+        "role": "semantic",
+        "displayName": "Mulberry Ink (IN PROGRESS)",
+        "canonical": "#8E4D80",
+        "tonalRamp": ["#3C1B35", "#6E3A63", "#8E4D80", "#AA6B9C", "#C28EB6", "#D5B1CD", "#E7D1E2", "#F3E8F0"]
+      },
+      "status-resolved-accent": {
+        "role": "semantic",
+        "displayName": "Verdigris Pine (RESOLVED)",
+        "canonical": "#217353",
+        "tonalRamp": ["#0E3325", "#1A563E", "#217353", "#38916E", "#5BAE8D", "#88C7AE", "#BADFD0", "#DFEFE7"]
+      },
+      "status-closed-accent": {
+        "role": "semantic",
+        "displayName": "Charcoal Stone (CLOSED)",
+        "canonical": "#636E68",
+        "tonalRamp": ["#242A27", "#3A423D", "#49524D", "#636E68", "#818C86", "#A4ADA8", "#C8CECA", "#E9ECE9"]
+      },
+      "status-rejected-ink": {
+        "role": "semantic",
+        "displayName": "Oxblood Ink (Error/Rejected)",
+        "canonical": "#8E2620",
+        "tonalRamp": ["#42100D", "#6B1B16", "#8E2620", "#B03B34", "#CA655F", "#DE9590", "#EDC4C1", "#F9E5E3"]
+      }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Public landing hero headline only." },
+      "headline": { "displayName": "Headline", "purpose": "Public section headings and login header." },
+      "title": { "displayName": "Title", "purpose": "Authenticated workspace page titles." },
+      "card-title": { "displayName": "Card Title", "purpose": "Card headings, modals, and ticket subjects." },
+      "body": { "displayName": "Body", "purpose": "Narrative prose, descriptions, and timeline remarks." },
+      "body-sm": { "displayName": "Body Small", "purpose": "Table cells, forms, navigation, and metadata." },
+      "label": { "displayName": "Label", "purpose": "Form labels, table headers, and KPI titles." },
+      "mono-id": { "displayName": "Mono ID", "purpose": "Sequential ticket IDs (CMP-00001) and timestamps." }
+    },
+    "shadows": [
+      { "name": "none", "value": "none", "purpose": "Flat rows, badges, and inline tags." },
+      { "name": "sm", "value": "0 1px 2px rgba(27, 36, 32, 0.05)", "purpose": "Buttons, controls, and list items." },
+      { "name": "card", "value": "0 1px 3px rgba(27, 36, 32, 0.05), 0 1px 2px -1px rgba(27, 36, 32, 0.04)", "purpose": "Ledger sheets, auth card, and dashboard cards." },
+      { "name": "hover", "value": "0 6px 14px -4px rgba(27, 36, 32, 0.09), 0 2px 4px -2px rgba(27, 36, 32, 0.05)", "purpose": "Interactive cards on hover or focus." },
+      { "name": "overlay", "value": "0 18px 36px -10px rgba(19, 41, 36, 0.18), 0 6px 14px -4px rgba(19, 41, 36, 0.08)", "purpose": "Mobile sidebar drawer, popovers, and landing mockup." }
+    ],
+    "motion": [
+      { "name": "ease-out", "value": "cubic-bezier(0.22, 1, 0.36, 1)", "purpose": "Primary exponential settle easing." },
+      { "name": "ease-standard", "value": "cubic-bezier(0.4, 0, 0.2, 1)", "purpose": "Neutral color and border transitions." },
+      { "name": "duration-fast", "value": "140ms", "purpose": "Hover, focus rings, and button press states." },
+      { "name": "duration-base", "value": "220ms", "purpose": "Modest card lift, tabs, and filter updates." },
+      { "name": "duration-slow", "value": "320ms", "purpose": "Mobile sidebar drawer and backdrop fades." }
+    ],
+    "breakpoints": [
+      { "name": "xs", "value": "360px" },
+      { "name": "sm", "value": "480px" },
+      { "name": "md", "value": "540px" },
+      { "name": "tablet", "value": "768px" },
+      { "name": "desktop", "value": "1024px" },
+      { "name": "wide", "value": "1320px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Main commitment action such as Submit Complaint or Update Status.",
+      "html": "<button class=\"ds-btn ds-btn-primary\">Submit Grievance</button>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 44px; padding: 0 20px; border-radius: 6px; font-family: 'Atkinson Hyperlegible Next', sans-serif; font-size: 14px; font-weight: 600; cursor: pointer; transition: background-color 140ms cubic-bezier(0.22, 1, 0.36, 1), transform 140ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 140ms cubic-bezier(0.22, 1, 0.36, 1); } .ds-btn-primary { background: var(--brand-primary, #17332C); color: #FFFFFF; border: 1px solid var(--brand-primary-hover, #0F241F); box-shadow: 0 1px 2px rgba(27,36,32,0.05); } .ds-btn-primary:hover { background: var(--brand-primary-hover, #0F241F); transform: translateY(-1px); } .ds-btn-primary:active { transform: scale(0.985); } .ds-btn-primary:focus-visible { outline: 2px solid #17332C; outline-offset: 2px; }"
+    },
+    {
+      "name": "Accent Button",
+      "kind": "button",
+      "refersTo": "button-accent",
+      "description": "Secondary high-emphasis action such as Send Official Response.",
+      "html": "<button class=\"ds-btn ds-btn-accent\">Send Response</button>",
+      "css": ".ds-btn-accent { display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 44px; padding: 0 20px; border-radius: 6px; font-family: 'Atkinson Hyperlegible Next', sans-serif; font-size: 14px; font-weight: 600; background: var(--accent-terracotta, #A64B2A); color: #FFFFFF; border: 1px solid var(--accent-terracotta-hover, #8B3D21); cursor: pointer; transition: background-color 140ms ease, transform 140ms ease; } .ds-btn-accent:hover { background: var(--accent-terracotta-hover, #8B3D21); transform: translateY(-1px); } .ds-btn-accent:active { transform: scale(0.985); } .ds-btn-accent:focus-visible { outline: 2px solid #17332C; outline-offset: 2px; }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Neutral alternative action paired with a primary CTA.",
+      "html": "<button class=\"ds-btn ds-btn-secondary\">Cancel</button>",
+      "css": ".ds-btn-secondary { display: inline-flex; align-items: center; justify-content: center; height: 42px; padding: 0 18px; border-radius: 6px; font-family: 'Atkinson Hyperlegible Next', sans-serif; font-size: 14px; font-weight: 600; background: #FFFFFF; color: #1B2420; border: 1px solid #858074; cursor: pointer; transition: background-color 140ms ease, border-color 140ms ease; } .ds-btn-secondary:hover { background: #EDEAE2; border-color: #17332C; } .ds-btn-secondary:focus-visible { outline: 2px solid #17332C; outline-offset: 2px; }"
+    },
+    {
+      "name": "Status Badges",
+      "kind": "chip",
+      "refersTo": "badge-pending",
+      "description": "All five database complaint lifecycle states with distinct ink, tint, and border.",
+      "html": "<div style=\"display:flex;gap:8px;flex-wrap:wrap;\"><span class=\"ds-status ds-pending\">PENDING</span><span class=\"ds-status ds-submitted\">SUBMITTED</span><span class=\"ds-status ds-progress\">IN PROGRESS</span><span class=\"ds-status ds-resolved\">RESOLVED</span><span class=\"ds-status ds-closed\">CLOSED</span></div>",
+      "css": ".ds-status { display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: 9999px; font-family: 'Atkinson Hyperlegible Next', sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; border: 1px solid transparent; } .ds-pending { background: #FBF0D9; color: #7C4A0A; border-color: #E8CFA0; } .ds-submitted { background: #E2EFF6; color: #1E4D6B; border-color: #BDD6E5; } .ds-progress { background: #F3E8F0; color: #6E3A63; border-color: #DDC2D6; } .ds-resolved { background: #DFEFE7; color: #1A563E; border-color: #B4D6C5; } .ds-closed { background: #E9ECE9; color: #49524D; border-color: #CBD2CD; }"
+    },
+    {
+      "name": "Priority Tags",
+      "kind": "chip",
+      "description": "Four database priority levels styled as sharp archival stamps.",
+      "html": "<div style=\"display:flex;gap:8px;flex-wrap:wrap;\"><span class=\"ds-prio ds-low\">Low</span><span class=\"ds-prio ds-med\">Medium</span><span class=\"ds-prio ds-high\">High</span><span class=\"ds-prio ds-urgent\">Urgent</span></div>",
+      "css": ".ds-prio { display: inline-flex; align-items: center; padding: 2px 8px; border-radius: 3px; font-family: 'Atkinson Hyperlegible Next', sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; border: 1px solid transparent; } .ds-low { background: #ECEEEB; color: #4A5650; border-color: #D2D6D0; } .ds-med { background: #E3EFF6; color: #214F6E; border-color: #BFD6E6; } .ds-high { background: #FCE9DC; color: #8F3D13; border-color: #ECC3A6; } .ds-urgent { background: #FBE4E5; color: #8B1E24; border-color: #E8B8BA; }"
+    },
+    {
+      "name": "Text Input",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "Standard form input with 3.6:1 control border and soft pine focus halo.",
+      "html": "<label class=\"ds-label\">Email Address<input class=\"ds-input\" type=\"email\" placeholder=\"student@college.edu\" /></label>",
+      "css": ".ds-label { display: flex; flex-direction: column; gap: 6px; font-family: 'Atkinson Hyperlegible Next', sans-serif; font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #4A5650; } .ds-input { height: 44px; padding: 10px 14px; border: 1px solid #858074; border-radius: 6px; background: #FFFFFF; color: #1B2420; font-family: 'Atkinson Hyperlegible Next', sans-serif; font-size: 14px; font-weight: 400; text-transform: none; letter-spacing: 0; } .ds-input::placeholder { color: #5F6B64; } .ds-input:focus-visible { outline: none; border-color: #17332C; box-shadow: 0 0 0 3px #E2ECE8; }"
+    },
+    {
+      "name": "Ledger Card",
+      "kind": "card",
+      "refersTo": "card-ledger",
+      "description": "Core white sheet container resting on the archival paper canvas.",
+      "html": "<article class=\"ds-card\"><div class=\"ds-card-meta\"><span class=\"ds-id\">CMP-00042</span><span class=\"ds-status-pill\">IN PROGRESS</span></div><h3 class=\"ds-card-title\">Main Library 2nd Floor — Wi-Fi Offline</h3><p class=\"ds-card-body\">Signal drops repeatedly near study carrels 12–18 during peak hours.</p></article>",
+      "css": ".ds-card { background: #FFFFFF; border: 1px solid #D8D3C8; border-radius: 10px; padding: 20px 24px; box-shadow: 0 1px 3px rgba(27,36,32,0.05), 0 1px 2px -1px rgba(27,36,32,0.04); font-family: 'Atkinson Hyperlegible Next', sans-serif; } .ds-card-meta { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; } .ds-id { font-family: 'JetBrains Mono', monospace; font-size: 13px; font-weight: 500; font-variant-numeric: tabular-nums; color: #4A5650; background: #F2EFE9; padding: 2px 8px; border-radius: 3px; border: 1px solid #E8E4DA; } .ds-status-pill { background: #F3E8F0; color: #6E3A63; border: 1px solid #DDC2D6; border-radius: 9999px; font-size: 11px; font-weight: 700; letter-spacing: 0.05em; padding: 3px 10px; } .ds-card-title { font-family: 'Crimson Pro', Georgia, serif; font-size: 20px; font-weight: 600; color: #1B2420; margin: 0 0 6px; } .ds-card-body { font-size: 14px; color: #4A5650; margin: 0; line-height: 1.5; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Registrar's Ledger",
+    "overview": "Complaint Desk looks and behaves like a modern university registrar's record book — calm, durable, legible, and accountable. It trades glossy startup gradients, purple-blue AI palettes, and cold Tailwind slate defaults for warm archival paper, deep library pine, and burnished terracotta accents inspired by stitched ledgers, brass desk plaques, and inked case stamps.\n\nThe system serves two distinct jobs in one coherent visual world: welcoming clarity on the public portal and login screen, and high-trust operational scanability inside the student and administrator workspaces. Every surface favors crisp typography, hairline rules, honest flat fills, and verified WCAG 2.1 AA contrast over decorative shadows or motion noise.",
+    "keyCharacteristics": [
+      "Warm archival paper ground (#F7F5F0) with crisp white ledger sheets (#FFFFFF) and muted warm hairline borders (#D8D3C8).",
+      "Authoritative dark Library Pine navigation rail (#132924) paired with Library Pine primary actions (#17332C) and restrained Burnished Terracotta secondary accents (#A64B2A).",
+      "Scholarly serif headings (Crimson Pro) anchored by WCAG-first UI sans (Atkinson Hyperlegible Next) and tabular monospace ticket identifiers (JetBrains Mono).",
+      "Five distinct archival-ink status palettes (PENDING, SUBMITTED, IN PROGRESS, RESOLVED, CLOSED) and four priority tiers (Low, Medium, High, Urgent), every pair verified >= 6.2:1 contrast.",
+      "Flat, tactile components with crisp 1px borders, warm ambient shadows, and zero glossy button gradients or rainbow card stripes."
+    ],
+    "rules": [
+      { "name": "The Two-Tone Authority Rule", "body": "Use Library Pine for structure and primary commitments, and reserve Burnished Terracotta for at most one high-signal accent or response action per view. Never place pine, terracotta, and multiple status hues side by side as competing decorative blocks.", "section": "colors" },
+      { "name": "The Ink-On-Tint Rule", "body": "Every badge, alert banner, and status tag pairs a dark saturated ink with a low-saturation warm tint and a matching 1px border — never bright pure fills with white text for status pills, and never unbordered neon pastels.", "section": "colors" },
+      { "name": "The No-Gradient Chrome Rule", "body": "Surfaces, buttons, badges, and headlines stay flat and solid. Contrast, weight, border definition, and warm spacing create hierarchy — never vertical glossy button gradients or gradient-clipped text.", "section": "colors" },
+      { "name": "The Single Serif Voice Rule", "body": "Reserve Crimson Pro for headings at 20px and above (h1, h2, hero statements, and brand wordmark). Keep all controls, form labels, buttons, table cells, navigation items, and badges in Atkinson Hyperlegible Next so interactive chrome stays fast to scan.", "section": "typography" },
+      { "name": "The Warm Ink Shadow Rule", "body": "Every shadow derives its tint from Registrar Ink (#1B2420) or Sidebar Pine (#132924) at low opacity. Zero-offset colored halos are banned.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do use semantic CSS tokens (--surface-canvas, --brand-primary, --status-resolved-bg, --priority-urgent-ink) instead of hardcoded hex values.",
+      "Do keep Crimson Pro for headings >= 20px, Atkinson Hyperlegible Next for all UI/body text, and JetBrains Mono (tabular-nums) for ticket IDs and timestamps.",
+      "Do distinguish every status (PENDING, SUBMITTED, IN PROGRESS, RESOLVED, CLOSED) and every priority (Low, Medium, High, Urgent) with its own text label, background tint, dark ink, and 1px border.",
+      "Do maintain a minimum 44px height on interactive buttons, inputs, and mobile navigation targets with visible :focus-visible outlines.",
+      "Do pair font-variant-numeric: tabular-nums with all dashboard counts, ticket IDs, and date columns so numbers align vertically.",
+      "Do keep all shadows tinted with Registrar Ink (#1B2420) or Sidebar Pine (#132924) at low opacity with a vertical offset."
+    ],
+    "donts": [
+      "Don't introduce purple-blue AI gradients, neon emerald buttons, or raw Tailwind slate/indigo defaults (#0f172a, #3b82f6, #8b5cf6, #10b981).",
+      "Don't use vertical glossy gradients on buttons or gradient-clipped text on headlines.",
+      "Don't style RESOLVED or CLOSED tickets in orange or reuse the same pill colors for PENDING and SUBMITTED.",
+      "Don't add thick colored left-border stripes to rounded notification items or rainbow top bars on stat cards during page redesigns; use full 1px borders, subtle tint shifts, and crisp leading indicators/labels.",
+      "Don't drop body or secondary text contrast below 4.5:1 (or below 3.0:1 on form borders and large display text), or ship emoji as UI icons.",
+      "Don't animate layout properties (width, height, top, left) or ignore prefers-reduced-motion."
+    ]
+  }
+}
