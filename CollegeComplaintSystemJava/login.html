@@ -3,53 +3,256 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Login - Complaint Desk</title>
+  <title>Log in - Complaint Desk</title>
+  <meta name="description" content="Log in to Complaint Desk to file campus complaints and follow repair updates.">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/auth.css">
 </head>
 <body class="auth-page">
 
-  <div class="auth-header">
-    <a href="index.html" style="display:inline-flex; align-items:center; gap:6px; font-size:13px; font-weight:500; color:#64748b; margin-bottom:14px; text-decoration:none;">
-      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
-      Back to Home
-    </a>
-    <h1><a href="index.html" style="color:inherit; text-decoration:none;">Complaint Desk</a></h1>
-    <p>Login to manage complaints</p>
-  </div>
+  <a href="#loginForm" class="skip-link">Skip to login form</a>
 
-  <div class="auth-card">
-    <div id="loginError" class="auth-error"></div>
+  <div class="auth-shell">
+    <!-- ====================================================================
+         Left Editorial Brand Panel (Matches Landing Page)
+         ==================================================================== -->
+    <aside class="auth-brand-panel" aria-label="Complaint Desk overview">
+      <svg class="auth-arcs" viewBox="0 0 640 900" fill="none" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <path class="auth-arc-dashed" d="M-80 710 C120 560, 220 690, 440 430 C570 275, 620 140, 720 40" />
+        <path class="auth-arc-soft" d="M-60 220 C160 110, 320 340, 680 180" />
+      </svg>
 
-    <form id="loginForm">
-      <div class="form-group">
-        <label for="email">EMAIL</label>
-        <input type="email" id="email" name="email" class="form-control" required autocomplete="email">
+      <div class="auth-brand-inner">
+        <a href="index.html" class="auth-brand-link" aria-label="Complaint Desk home">
+          <span class="auth-brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="4" y="3" width="16" height="18" rx="2.5"></rect>
+              <line x1="8" y1="8.5" x2="16" y2="8.5"></line>
+              <line x1="8" y1="12.5" x2="13" y2="12.5"></line>
+              <path d="M8.5 16.5l2 2 5-4.5"></path>
+            </svg>
+          </span>
+          <span class="auth-brand-name">Complaint Desk</span>
+        </a>
+
+        <div class="auth-editorial-copy">
+          <h2 class="auth-editorial-title">
+            Back to your<br>
+            <span class="auth-title-highlight">campus desk</span>
+          </h2>
+          <p class="auth-editorial-lead">
+            Send a complaint, read staff notes, and track every repair from one place.
+          </p>
+        </div>
+
+        <!-- Minimal Editorial Ticket & Envelope Illustration -->
+        <div class="auth-art" aria-hidden="true">
+          <svg class="auth-svg" viewBox="0 0 380 230" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path class="auth-art-blob" d="M36 186 C12 134, 48 54, 136 36 C220 18, 322 44, 344 114 C362 172, 304 214, 206 212 C126 210, 56 216, 36 186 Z" />
+
+            <!-- Leaf silhouette -->
+            <path class="auth-leaf" d="M62 192 C32 152, 26 102, 54 68 C74 108, 84 150, 72 192 Z" />
+            <path class="auth-leaf-accent" d="M312 194 C340 164, 358 124, 344 88 C318 116, 304 154, 306 194 Z" />
+
+            <!-- Crisp Claim Slip -->
+            <g class="auth-slip">
+              <rect class="slip-shadow" x="112" y="42" width="168" height="142" rx="10" transform="rotate(-3 196 113)" />
+              <rect class="slip-card" x="104" y="34" width="168" height="142" rx="10" transform="rotate(-3 188 105)" />
+              <rect class="slip-top-bar" x="104" y="34" width="168" height="32" rx="10" transform="rotate(-3 188 105)" />
+              <rect class="slip-top-cover" x="104" y="54" width="168" height="12" transform="rotate(-3 188 105)" />
+              <rect class="slip-stamp" x="122" y="82" width="58" height="18" rx="3" transform="rotate(-3 188 105)" />
+              <text class="slip-stamp-text" x="151" y="94" text-anchor="middle" transform="rotate(-3 188 105)">PORTAL</text>
+              <rect class="slip-line-dark" x="122" y="114" width="124" height="8" rx="3" transform="rotate(-3 188 105)" />
+              <rect class="slip-line" x="122" y="132" width="96" height="7" rx="3" transform="rotate(-3 188 105)" />
+              <rect class="slip-line" x="122" y="148" width="112" height="7" rx="3" transform="rotate(-3 188 105)" />
+            </g>
+
+            <!-- Terracotta Check Seal -->
+            <g class="auth-seal">
+              <circle class="seal-disc" cx="272" cy="148" r="24" />
+              <circle class="seal-dash" cx="272" cy="148" r="18" />
+              <path class="seal-mark" d="M263 148 l6 6 l12 -13" />
+            </g>
+          </svg>
+        </div>
+      </div>
+    </aside>
+
+    <!-- ====================================================================
+         Right Form Panel (Archival Paper Surface)
+         ==================================================================== -->
+    <main class="auth-form-panel">
+      <div class="auth-top-bar">
+        <a href="index.html" class="back-link">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="19" y1="12" x2="5" y2="12"></line>
+            <polyline points="12 19 5 12 12 5"></polyline>
+          </svg>
+          <span>Back to Home</span>
+        </a>
       </div>
 
-      <div class="form-group">
-        <label for="password">PASSWORD</label>
-        <input type="password" id="password" name="password" class="form-control" required autocomplete="current-password">
-      </div>
+      <div class="auth-form-wrap">
+        <div class="auth-card">
+          <div class="auth-header">
+            <h1>Sign in</h1>
+            <p>Use your college email and password.</p>
+          </div>
 
-      <button type="submit" class="btn-primary" id="btnSignIn">Sign In</button>
-    </form>
+          <div id="loginError" class="auth-error" role="alert" aria-live="polite">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"></circle>
+              <line x1="12" y1="8" x2="12" y2="12.5"></line>
+              <circle cx="12" cy="16" r="0.6" fill="currentColor"></circle>
+            </svg>
+            <span id="loginErrorText"></span>
+          </div>
+
+          <form id="loginForm" novalidate>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <div class="input-wrap">
+                <svg class="input-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+                  <path d="m3 7 9 6 9-6"></path>
+                </svg>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  class="form-control"
+                  placeholder="you@college.edu"
+                  required
+                  autocomplete="email"
+                  inputmode="email"
+                >
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="password">Password</label>
+              <div class="input-wrap">
+                <svg class="input-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="5" y="11" width="14" height="10" rx="2"></rect>
+                  <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
+                </svg>
+                <input
+                  type="password"
+                  id="password"
+                  name="password"
+                  class="form-control form-control-password"
+                  placeholder="Enter your password"
+                  required
+                  autocomplete="current-password"
+                >
+                <button
+                  type="button"
+                  class="password-toggle"
+                  id="togglePassword"
+                  aria-label="Show password"
+                  aria-pressed="false"
+                  aria-controls="password"
+                >
+                  <svg class="eye-show" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"></path>
+                    <circle cx="12" cy="12" r="3"></circle>
+                  </svg>
+                  <svg class="eye-hide" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M9.88 9.88a3 3 0 1 0 4.24 4.24"></path>
+                    <path d="M10.73 5.08A10.43 10.43 0 0 1 12 5c6.5 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68"></path>
+                    <path d="M6.61 6.61A13.52 13.52 0 0 0 2 12s3.5 7 10 7a9.74 9.74 0 0 0 5.39-1.61"></path>
+                    <line x1="2" y1="2" x2="22" y2="22"></line>
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <button type="submit" class="btn-primary" id="btnSignIn">
+              <span class="btn-spinner" aria-hidden="true"></span>
+              <span class="btn-label">Sign In</span>
+              <svg class="btn-arrow" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </button>
+          </form>
+        </div>
+
+        <p class="auth-footnote">
+          Need help signing in? Contact your campus office.
+        </p>
+      </div>
+    </main>
   </div>
 
   <script>
     const loginForm = document.getElementById("loginForm");
     const loginError = document.getElementById("loginError");
+    const loginErrorText = document.getElementById("loginErrorText");
     const btnSignIn = document.getElementById("btnSignIn");
+    const btnLabel = btnSignIn.querySelector(".btn-label");
+    const emailInput = document.getElementById("email");
+    const passwordInput = document.getElementById("password");
+    const togglePassword = document.getElementById("togglePassword");
+
+    function showError(message, focusField) {
+      loginErrorText.textContent = message;
+      loginError.classList.remove("is-visible");
+      // Trigger smooth replay for repeated errors
+      void loginError.offsetWidth;
+      loginError.classList.add("is-visible");
+      if (focusField) {
+        focusField.setAttribute("aria-invalid", "true");
+        focusField.focus();
+      }
+    }
+
+    function clearError() {
+      loginError.classList.remove("is-visible");
+      loginErrorText.textContent = "";
+      emailInput.removeAttribute("aria-invalid");
+      passwordInput.removeAttribute("aria-invalid");
+    }
+
+    function setLoading(loading) {
+      btnSignIn.disabled = loading;
+      btnSignIn.classList.toggle("is-loading", loading);
+      btnSignIn.setAttribute("aria-busy", loading ? "true" : "false");
+      btnLabel.textContent = loading ? "Signing In..." : "Sign In";
+    }
+
+    emailInput.addEventListener("input", clearError);
+    passwordInput.addEventListener("input", clearError);
+
+    togglePassword.addEventListener("click", function () {
+      const showing = passwordInput.type === "text";
+      passwordInput.type = showing ? "password" : "text";
+      togglePassword.classList.toggle("is-showing", !showing);
+      togglePassword.setAttribute("aria-pressed", !showing ? "true" : "false");
+      togglePassword.setAttribute("aria-label", showing ? "Show password" : "Hide password");
+    });
 
     loginForm.addEventListener("submit", async function (e) {
       e.preventDefault();
-      loginError.style.display = "none";
+      clearError();
 
-      const email = document.getElementById("email").value.trim().toLowerCase();
-      const password = document.getElementById("password").value;
+      const email = emailInput.value.trim().toLowerCase();
+      const password = passwordInput.value;
 
-      btnSignIn.disabled = true;
-      btnSignIn.textContent = "Signing In...";
+      if (!email) {
+        showError("Enter your college email address.", emailInput);
+        return;
+      }
+      if (!emailInput.checkValidity()) {
+        showError("Enter a valid email address, such as name@college.edu.", emailInput);
+        return;
+      }
+      if (!password) {
+        showError("Enter your password to continue.", passwordInput);
+        return;
+      }
+
+      setLoading(true);
 
       try {
         // Send authentication request to Java Servlet
@@ -80,17 +283,13 @@
           // Redirect to authorized workspace
           window.location.href = data.redirectUrl;
         } else {
-          loginError.textContent = data.message || "Invalid email or password.";
-          loginError.style.display = "block";
-          btnSignIn.disabled = false;
-          btnSignIn.textContent = "Sign In";
+          showError(data.message || "Invalid email or password. Check your details and try again.", passwordInput);
+          setLoading(false);
         }
       } catch (err) {
         console.error("Backend login error:", err);
-        loginError.textContent = "Unable to connect to the backend server. Please verify your connection or server status.";
-        loginError.style.display = "block";
-        btnSignIn.disabled = false;
-        btnSignIn.textContent = "Sign In";
+        showError("Unable to reach the server right now. Check your connection and try again.");
+        setLoading(false);
       }
     });
   </script>

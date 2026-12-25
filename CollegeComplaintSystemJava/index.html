@@ -3,652 +3,514 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Complaint Desk — College Grievance Management System</title>
-  <meta name="description" content="Centralized, transparent, and role-secured campus complaint redressal platform for college students and administration.">
+  <title>Complaint Desk</title>
+  <meta name="description" content="File a campus complaint for the canteen, admin office, or buildings, then log in to follow updates.">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/landing.css">
 </head>
 <body class="landing-page" id="top">
 
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
   <!-- ========================================================================
-       1. Top Sticky Navigation Bar
+       1. Clean Navigation Bar (Log In always visible, even on mobile)
        ======================================================================== -->
-  <header class="landing-navbar">
-    <div class="landing-container">
-      <div class="landing-nav-inner">
-        <!-- Brand Emblem & Title -->
-        <a href="index.html" class="landing-brand" aria-label="Complaint Desk Home">
-          <div class="brand-icon-box">
-            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
-              <polyline points="14 2 14 8 20 8"></polyline>
-              <path d="M9 15l2 2 4-4"></path>
-            </svg>
-          </div>
-          <div class="brand-text-block">
-            <span class="brand-title">Complaint Desk</span>
-            <span class="brand-badge">Campus Grievance System</span>
-          </div>
-        </a>
+  <header class="site-nav" id="siteNav">
+    <div class="wrap site-nav-inner">
+      <a href="#top" class="site-brand" aria-label="Complaint Desk home">
+        <span class="site-brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="4" y="3" width="16" height="18" rx="2.5"></rect>
+            <line x1="8" y1="8.5" x2="16" y2="8.5"></line>
+            <line x1="8" y1="12.5" x2="13" y2="12.5"></line>
+            <path d="M8.5 16.5l2 2 5-4.5"></path>
+          </svg>
+        </span>
+        <span class="site-brand-name">Complaint Desk</span>
+      </a>
 
-        <!-- Desktop Navigation Links -->
-        <nav>
-          <ul class="landing-nav-links" id="navLinks">
-            <li><a href="#workflow">How It Works</a></li>
-            <li><a href="#features">Capabilities</a></li>
-            <li><a href="#tracking">Audit & Security</a></li>
-          </ul>
-        </nav>
-
-        <!-- Navigation Action Buttons -->
-        <div class="landing-nav-actions">
-          <a href="login.html" class="nav-btn-signin" id="navSignInBtn">
-            <span>Sign In</span>
-            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <line x1="5" y1="12" x2="19" y2="12"></line>
-              <polyline points="12 5 19 12 12 19"></polyline>
-            </svg>
-          </a>
-          <button class="mobile-nav-toggle" id="mobileNavToggle" aria-label="Toggle Navigation Menu">
-            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
-              <line x1="3" y1="12" x2="21" y2="12"></line>
-              <line x1="3" y1="6" x2="21" y2="6"></line>
-              <line x1="3" y1="18" x2="21" y2="18"></line>
-            </svg>
-          </button>
-        </div>
-      </div>
+      <nav class="site-nav-actions" aria-label="Primary">
+        <a href="#campus-map" class="nav-link">Campus map</a>
+        <a href="login.html" class="btn nav-login-btn" id="navSignInBtn">Log in</a>
+      </nav>
     </div>
   </header>
 
-  <!-- ========================================================================
-       2. Hero Section: Authentic Campus Grievance Platform
-       ======================================================================== -->
-  <section class="hero-section">
-    <div class="landing-container">
-      <div class="hero-grid">
-        
-        <!-- Left: Headline, Description & CTAs -->
-        <div class="hero-content">
-          <h1 class="hero-headline">
-            Resolving campus issues with <span class="accent-text">clarity, speed, & accountability.</span>
+  <main id="main-content">
+
+    <!-- ======================================================================
+         2. Simple, Bold Poster Hero (Inspired by reference artwork)
+         ====================================================================== -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <!-- Sweeping background tracking curves inspired by editorial poster art -->
+      <svg class="hero-bg-arcs" viewBox="0 0 1440 760" fill="none" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <path class="bg-arc bg-arc-dashed" d="M-80 610 C220 420, 480 680, 820 340 C1080 80, 1280 220, 1520 120" />
+        <path class="bg-arc bg-arc-soft" d="M-40 160 C260 40, 460 280, 740 170 C990 70, 1240 310, 1500 260" />
+      </svg>
+
+      <div class="wrap hero-grid">
+        <div class="hero-copy hero-anim">
+          <h1 id="hero-heading" class="hero-title">
+            File a complaint<br>
+            <span class="title-highlight">get it resolved</span>
           </h1>
 
-          <p class="hero-description">
-            A centralized grievance desk built for college students and administration. Report infrastructure, IT, and facility issues in seconds, track chronological audit milestones, and verify resolutions in real time.
+          <p class="hero-lead">
+            Report issues across the canteen, offices, or campus buildings. Log in to send a complaint and check progress.
           </p>
 
-          <div class="hero-cta-group">
-            <a href="login.html" class="btn-hero-primary" id="heroSignInBtn">
-              <span>Sign In to Portal</span>
-              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+          <div class="hero-actions">
+            <a href="login.html" class="btn hero-login-btn" id="heroSignInBtn">
+              <span>Log in to file</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <line x1="5" y1="12" x2="19" y2="12"></line>
                 <polyline points="12 5 19 12 12 19"></polyline>
               </svg>
             </a>
-            <a href="#workflow" class="btn-hero-secondary">
-              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
-                <polyline points="6 9 12 15 18 9"></polyline>
-              </svg>
-              <span>How It Works</span>
-            </a>
-          </div>
-
-          <!-- Trust Badges Row -->
-          <div class="hero-feature-tags">
-            <div class="hero-tag-item">
-              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5">
-                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
-                <polyline points="22 4 12 14.01 9 11.01"></polyline>
-              </svg>
-              <span>Instant Ticket Routing</span>
-            </div>
-            <div class="hero-tag-item">
-              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5">
-                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
-                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
-              </svg>
-              <span>Server-Enforced Role Security</span>
-            </div>
-            <div class="hero-tag-item">
-              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5">
-                <circle cx="12" cy="12" r="10"></circle>
-                <polyline points="12 6 12 12 16 14"></polyline>
-              </svg>
-              <span>Chronological Audit Trail</span>
-            </div>
+            <a href="#campus-map" class="btn hero-map-btn">Preview campus map</a>
           </div>
         </div>
 
-        <!-- Right: Authentic Ticket Preview Mockup -->
-        <div class="hero-visual">
-          <div class="mockup-card-container">
-            <div class="mockup-window-header">
-              <div class="mockup-window-dots">
-                <span class="mockup-dot"></span>
-                <span class="mockup-dot"></span>
-                <span class="mockup-dot"></span>
-              </div>
-              <span class="mockup-window-title">LIVE GRIEVANCE TICKET</span>
-              <span style="font-size:11px; font-weight:600; color:#10b981;">● SYNCED</span>
+        <!-- Bespoke Editorial Vector Illustration (Zero external assets) -->
+        <div class="hero-art hero-anim hero-anim-delayed" aria-hidden="true">
+          <svg class="editorial-art" viewBox="0 0 560 470" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Ground warm organic backdrop blob -->
+            <path class="art-blob-sage" d="M98 370 C40 310, 52 178, 148 122 C230 74, 344 48, 434 94 C522 140, 536 276, 470 356 C412 426, 174 446, 98 370 Z" />
+            <path class="art-blob-ochre" d="M168 388 C126 356, 128 242, 212 200 C292 160, 412 178, 456 260 C490 324, 432 406, 332 414 C258 420, 200 412, 168 388 Z" />
+
+            <!-- Curved dashed paper-trail flight arc -->
+            <path class="art-flight-path" d="M52 292 C110 210, 172 190, 212 118 C242 64, 326 40, 396 86" />
+            <path class="art-flight-path-secondary" d="M352 380 C432 370, 486 300, 492 222" />
+
+            <!-- Botanical Campus Leaves (Library Pine & Sage) -->
+            <g class="art-leaves">
+              <path class="leaf-pine" d="M114 398 C72 346, 56 276, 92 230 C118 282, 134 338, 126 398 Z" />
+              <path class="leaf-vein" d="M116 394 C104 336, 94 282, 92 234" />
+              <path class="leaf-terracotta" d="M126 402 C102 386, 58 366, 44 332 C84 328, 118 358, 132 394 Z" />
+              <path class="leaf-sage" d="M430 398 C472 356, 514 294, 496 236 C458 274, 432 332, 422 396 Z" />
+              <path class="leaf-pine-sm" d="M420 404 C458 384, 502 374, 524 344 C486 336, 444 358, 418 394 Z" />
+              <path class="leaf-ochre-stem" d="M446 154 C468 118, 498 92, 524 88 C516 124, 490 154, 452 164 Z" />
+              <circle class="art-berry" cx="446" cy="186" r="8" />
+              <circle class="art-berry" cx="468" cy="198" r="5" />
+              <circle class="art-berry-sm" cx="76" cy="212" r="6" />
+            </g>
+
+            <!-- Stylized Campus Clock / Hall Silhouette Behind Clipboard -->
+            <g class="art-hall">
+              <rect class="hall-wall" x="150" y="138" width="128" height="196" rx="4" />
+              <path class="hall-gable" d="M142 138 L214 82 L286 138 Z" />
+              <circle class="hall-clock" cx="214" cy="120" r="11" />
+              <line class="hall-hand" x1="214" y1="120" x2="214" y2="114" />
+              <line class="hall-hand" x1="214" y1="120" x2="219" y2="122" />
+              <rect class="hall-window" x="172" y="162" width="22" height="32" rx="11" />
+              <rect class="hall-window" x="203" y="162" width="22" height="32" rx="11" />
+              <rect class="hall-window" x="234" y="162" width="22" height="32" rx="11" />
+              <rect class="hall-window" x="172" y="210" width="22" height="32" rx="11" />
+              <rect class="hall-window" x="203" y="210" width="22" height="32" rx="11" />
+              <rect class="hall-window" x="234" y="210" width="22" height="32" rx="11" />
+              <rect class="hall-door" x="196" y="274" width="36" height="60" rx="18" />
+            </g>
+
+            <!-- Main Focal Complaint Clipboard Sheet -->
+            <g class="art-clipboard">
+              <rect class="clip-shadow" x="242" y="134" width="194" height="252" rx="12" />
+              <rect class="clip-board" x="232" y="122" width="194" height="252" rx="12" />
+              <rect class="clip-paper" x="248" y="140" width="162" height="218" rx="6" />
+              <!-- Brass / Terracotta clip clasp -->
+              <rect class="clip-clasp" x="292" y="108" width="74" height="28" rx="6" />
+              <circle class="clip-pin" cx="329" cy="122" r="5" />
+
+              <!-- Crisp abstract lines representing ticket form -->
+              <rect class="paper-stamp" x="266" y="160" width="66" height="20" rx="3" />
+              <text class="paper-stamp-text" x="299" y="174" text-anchor="middle">LOGGED</text>
+
+              <rect class="paper-line-dark" x="266" y="198" width="122" height="9" rx="3" />
+              <rect class="paper-line" x="266" y="217" width="96" height="7" rx="3" />
+              <rect class="paper-line" x="266" y="233" width="114" height="7" rx="3" />
+
+              <!-- Check items -->
+              <rect class="paper-check-box is-done" x="266" y="258" width="20" height="20" rx="4" />
+              <path class="paper-check" d="M271 268 l4 4 l7 -8" />
+              <rect class="paper-line-dark" x="296" y="264" width="84" height="8" rx="3" />
+
+              <rect class="paper-check-box is-done" x="266" y="290" width="20" height="20" rx="4" />
+              <path class="paper-check" d="M271 300 l4 4 l7 -8" />
+              <rect class="paper-line-dark" x="296" y="296" width="68" height="8" rx="3" />
+
+              <rect class="paper-check-box" x="266" y="322" width="20" height="20" rx="4" />
+              <rect class="paper-line" x="296" y="328" width="92" height="8" rx="3" />
+            </g>
+
+            <!-- Floating Envelope Slip (lower left, gently bobbing) -->
+            <g class="art-envelope float-slow">
+              <rect class="env-shadow" x="108" y="276" width="106" height="72" rx="6" transform="rotate(-9 161 312)" />
+              <rect class="env-body" x="102" y="268" width="106" height="72" rx="6" transform="rotate(-9 155 304)" />
+              <path class="env-flap" d="M100 278 L158 310 L204 264" transform="rotate(-9 155 304)" />
+              <circle class="env-seal" cx="158" cy="310" r="10" transform="rotate(-9 155 304)" />
+            </g>
+
+            <!-- Flying Paper Plane (sweeping along arc) -->
+            <g class="art-plane float-gentle" transform="translate(382 64) rotate(-8)">
+              <path class="plane-light" d="M0 24 L68 0 L42 54 L26 30 Z" />
+              <path class="plane-shade" d="M26 30 L68 0 L34 40 Z" />
+              <path class="plane-stroke" d="M0 24 L68 0 L42 54 L26 30 Z" />
+            </g>
+
+            <!-- Verified Check Stamp Seal (bottom right overlap) -->
+            <g class="art-seal">
+              <circle class="seal-outer" cx="432" cy="340" r="34" />
+              <circle class="seal-ring" cx="432" cy="340" r="26" />
+              <path class="seal-check" d="M419 340 l9 9 l17 -19" />
+            </g>
+
+            <!-- Ground baseline -->
+            <path class="art-ground" d="M36 404 H524" />
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         3. Interactive Campus Map + Redesigned Claim-Stub Complaint Card
+         ====================================================================== -->
+    <section class="map-section" id="campus-map" aria-labelledby="map-heading">
+      <div class="wrap">
+        <div class="map-section-head">
+          <h2 id="map-heading" class="map-heading">Where is the issue?</h2>
+          <p class="map-subheading">Select a campus spot to preview a ticket, then log in to file yours.</p>
+        </div>
+
+        <div class="campus-stage">
+          <!-- Interactive Campus Map (EXACT 4 requested locations, no "North Quad Plan") -->
+          <div class="campus-map-panel">
+            <div class="campus-map-wrap">
+              <svg class="campus-svg" viewBox="0 0 640 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Interactive campus map with Admin and Counter Office, Canteen, Building A, and Building C">
+                <!-- Walkways & central courtyard -->
+                <path class="map-walkway" d="M0 180 H640 M320 0 V360" />
+                <path class="map-arc" d="M168 180 C168 96, 472 96, 472 180 C472 264, 168 264, 168 180 Z" />
+                <circle class="map-courtyard" cx="320" cy="180" r="36" />
+                <circle class="map-courtyard-inner" cx="320" cy="180" r="14" />
+
+                <!-- Subtle foliage dots -->
+                <g class="map-trees" aria-hidden="true">
+                  <circle cx="250" cy="148" r="12" />
+                  <circle cx="264" cy="160" r="8" />
+                  <circle cx="390" cy="212" r="13" />
+                  <circle cx="374" cy="198" r="8" />
+                  <circle cx="48" cy="144" r="10" />
+                  <circle cx="596" cy="144" r="10" />
+                  <circle cx="596" cy="218" r="11" />
+                </g>
+
+                <!-- Top-Left: Admin & Counter Office -->
+                <g class="map-building is-active" data-building="admin" tabindex="0" role="button" aria-pressed="true" aria-label="Admin and Counter Office">
+                  <rect class="bld-shadow" x="42" y="34" width="214" height="98" rx="6" />
+                  <rect class="bld-base" x="36" y="28" width="214" height="98" rx="6" />
+                  <path class="bld-roof" d="M36 74 H250 M143 28 V126" />
+                  <rect class="bld-badge" x="48" y="40" width="22" height="22" rx="4" />
+                  <text class="bld-code" x="59" y="55" text-anchor="middle">1</text>
+                  <text class="bld-name" x="48" y="96">Admin &amp; Counter</text>
+                  <text class="bld-sub" x="48" y="114">Office</text>
+                </g>
+
+                <!-- Top-Right: Canteen -->
+                <g class="map-building" data-building="canteen" tabindex="0" role="button" aria-pressed="false" aria-label="Canteen">
+                  <rect class="bld-shadow" x="396" y="34" width="208" height="98" rx="6" />
+                  <rect class="bld-base" x="390" y="28" width="208" height="98" rx="6" />
+                  <path class="bld-roof" d="M390 74 H598 M494 28 V126" />
+                  <rect class="bld-badge" x="402" y="40" width="22" height="22" rx="4" />
+                  <text class="bld-code" x="413" y="55" text-anchor="middle">2</text>
+                  <text class="bld-name" x="402" y="102">Canteen</text>
+                </g>
+
+                <!-- Bottom-Left: Building A -->
+                <g class="map-building" data-building="buildingA" tabindex="0" role="button" aria-pressed="false" aria-label="Building A">
+                  <rect class="bld-shadow" x="42" y="236" width="214" height="96" rx="6" />
+                  <rect class="bld-base" x="36" y="230" width="214" height="96" rx="6" />
+                  <path class="bld-roof" d="M36 268 H250 M112 230 V326 M182 230 V326" />
+                  <rect class="bld-badge" x="48" y="242" width="22" height="22" rx="4" />
+                  <text class="bld-code" x="59" y="257" text-anchor="middle">A</text>
+                  <text class="bld-name" x="48" y="305">Building A</text>
+                </g>
+
+                <!-- Bottom-Right: Building C -->
+                <g class="map-building" data-building="buildingC" tabindex="0" role="button" aria-pressed="false" aria-label="Building C">
+                  <rect class="bld-shadow" x="396" y="236" width="208" height="96" rx="6" />
+                  <rect class="bld-base" x="390" y="230" width="208" height="96" rx="6" />
+                  <path class="bld-roof" d="M430 230 C460 278, 528 278, 558 230" />
+                  <rect class="bld-badge" x="402" y="242" width="22" height="22" rx="4" />
+                  <text class="bld-code" x="413" y="257" text-anchor="middle">C</text>
+                  <text class="bld-name" x="402" y="305">Building C</text>
+                </g>
+
+                <!-- Central compass dot -->
+                <g class="map-compass" transform="translate(320 180)" aria-hidden="true">
+                  <line x1="0" y1="-22" x2="0" y2="22" />
+                  <line x1="-22" y1="0" x2="22" y2="0" />
+                  <circle r="4" />
+                </g>
+
+                <!-- Active Pin Overlay -->
+                <g class="map-pin" id="mapPin" transform="translate(220 48)" aria-hidden="true">
+                  <circle class="map-pin-pulse" r="14" />
+                  <circle class="map-pin-core" r="6" />
+                </g>
+              </svg>
             </div>
 
-            <div class="mockup-body">
-              <div class="mockup-ticket-head">
-                <span class="mockup-ticket-id">CMP-00042</span>
-                <div class="mockup-badge-group">
-                  <span class="badge-priority priority-high" style="background:#fee2e2; color:#b91c1c; font-size:11px; font-weight:700; padding:2px 8px; border-radius:4px;">High</span>
-                  <span class="status-badge badge-in-progress" style="background:#ede9fe; color:#7c3aed; font-size:11px; font-weight:700; padding:2px 8px; border-radius:9999px;">IN PROGRESS</span>
+            <div class="campus-chips" role="tablist" aria-label="Campus locations">
+              <button type="button" class="bld-chip is-active" role="tab" aria-selected="true" data-building="admin">Admin &amp; Counter</button>
+              <button type="button" class="bld-chip" role="tab" aria-selected="false" data-building="canteen">Canteen</button>
+              <button type="button" class="bld-chip" role="tab" aria-selected="false" data-building="buildingA">Building A</button>
+              <button type="button" class="bld-chip" role="tab" aria-selected="false" data-building="buildingC">Building C</button>
+            </div>
+          </div>
+
+          <!-- Redesigned Editorial Claim-Stub Complaint Card -->
+          <article class="claim-card" id="claimCard" aria-live="polite">
+            <header class="claim-head">
+              <div class="claim-head-id">
+                <span class="claim-kicker">Ticket ID</span>
+                <span class="claim-id mono-id" id="slipId">CMP-00042</span>
+              </div>
+              <span class="stamp stamp-progress" id="slipStatus">IN PROGRESS</span>
+            </header>
+
+            <div class="claim-main">
+              <div class="claim-spot-row">
+                <span class="claim-spot-box" id="slipSpot">Admin &amp; Counter Office</span>
+                <span class="prio-stamp prio-high" id="slipPrio">High</span>
+              </div>
+
+              <h3 class="claim-title" id="slipTitle">Token display screen frozen at counter two</h3>
+
+              <div class="claim-details">
+                <div class="claim-detail">
+                  <span class="claim-detail-label">Area</span>
+                  <span class="claim-detail-value" id="slipLoc">Front Desk, Window 2</span>
+                </div>
+                <div class="claim-detail">
+                  <span class="claim-detail-label">Category</span>
+                  <span class="claim-detail-value" id="slipCat">Equipment</span>
                 </div>
               </div>
 
-              <h2 class="mockup-ticket-title">Main Library 2nd Floor — Wi-Fi Access Point Offline</h2>
-
-              <div class="mockup-ticket-meta">
-                <span><strong>Category:</strong> IT / Equipment</span>
-                <span>&bull;</span>
-                <span><strong>Location:</strong> Room 204</span>
-                <span>&bull;</span>
-                <span><strong>Student:</strong> Om Sharma</span>
+              <div class="claim-meter" aria-label="Ticket progress">
+                <div class="claim-meter-track">
+                  <div class="claim-meter-fill" id="slipFill" style="transform: scaleX(0.66);"></div>
+                </div>
+                <div class="claim-meter-labels">
+                  <span>Filed</span>
+                  <span>In queue</span>
+                  <span>Working</span>
+                  <span>Done</span>
+                </div>
               </div>
+            </div>
 
-              <div class="mockup-ticket-desc">
-                "Signal repeatedly drops during peak study hours near carrels 12-18. Equipment diagnostic shows router reboot loop."
-              </div>
+            <!-- Ticket Perforation Divider -->
+            <div class="claim-tear" aria-hidden="true">
+              <span class="tear-notch tear-left"></span>
+              <span class="tear-line"></span>
+              <span class="tear-notch tear-right"></span>
+            </div>
 
-              <div class="mockup-timeline-label">Audit Milestone History</div>
-              <div class="mockup-timeline">
-                <div class="mockup-step done">
-                  <div class="mockup-step-dot"></div>
-                  <div class="mockup-step-content">
-                    <span class="mockup-step-action">Grievance Submitted</span>
-                    <span class="mockup-step-note">By: Om Sharma (Student) &bull; Logged with High priority</span>
+            <footer class="claim-stub">
+              <div class="claim-note-wrap">
+                <span class="claim-avatar" id="slipAvatar" aria-hidden="true">S</span>
+                <div class="claim-note-copy">
+                  <div class="claim-note-meta">
+                    <strong id="slipBy">Staff update</strong>
+                    <span class="mono-id" id="slipTime">11:42</span>
                   </div>
-                </div>
-
-                <div class="mockup-step active">
-                  <div class="mockup-step-dot"></div>
-                  <div class="mockup-step-content">
-                    <span class="mockup-step-action">Status Updated to IN PROGRESS</span>
-                    <span class="mockup-step-note">By: System Administrator &bull; Network technician dispatched</span>
-                  </div>
-                </div>
-
-                <div class="mockup-step">
-                  <div class="mockup-step-dot"></div>
-                  <div class="mockup-step-content">
-                    <span class="mockup-step-action">Resolution Verification</span>
-                    <span class="mockup-step-note">Pending post-repair signoff & student notification</span>
-                  </div>
+                  <p id="slipNote">Technician checking the HDMI splitter behind counter two.</p>
                 </div>
               </div>
-            </div>
-          </div>
-        </div>
 
+              <a href="login.html" class="claim-action">
+                <span>Log in to report an issue</span>
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+            </footer>
+          </article>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
+
+  </main>
 
   <!-- ========================================================================
-       3. Platform Metrics Strip (Matching Dashboard Metric Cards)
+       4. Minimal Footer
        ======================================================================== -->
-  <section class="metrics-strip-section">
-    <div class="landing-container">
-      <div class="metrics-grid">
-        
-        <!-- Total Complaints Card -->
-        <div class="metric-box metric-total">
-          <div class="metric-label">TOTAL RECORDED</div>
-          <div class="metric-heading">Centralized Register</div>
-          <p class="metric-text">Every campus issue is assigned a unique sequential ID backed by PostgreSQL sequences.</p>
-        </div>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a href="#top" class="footer-brand">
+        <span class="site-brand-mark footer-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="4" y="3" width="16" height="18" rx="2.5"></rect>
+            <line x1="8" y1="8.5" x2="16" y2="8.5"></line>
+            <line x1="8" y1="12.5" x2="13" y2="12.5"></line>
+            <path d="M8.5 16.5l2 2 5-4.5"></path>
+          </svg>
+        </span>
+        <span class="footer-brand-name">Complaint Desk</span>
+      </a>
 
-        <!-- Pending Review Card -->
-        <div class="metric-box metric-pending">
-          <div class="metric-label">PENDING REVIEW</div>
-          <div class="metric-heading">Immediate Triage</div>
-          <p class="metric-text">Submitted grievances instantly notify campus administrators for classification and review.</p>
-        </div>
-
-        <!-- In Progress Card -->
-        <div class="metric-box metric-progress">
-          <div class="metric-label">IN ACTIVE PROGRESS</div>
-          <div class="metric-heading">Assigned Operations</div>
-          <p class="metric-text">Technicians and maintenance staff are dispatched with formal status remarks attached.</p>
-        </div>
-
-        <!-- Resolved Card -->
-        <div class="metric-box metric-resolved">
-          <div class="metric-label">RESOLVED & VERIFIED</div>
-          <div class="metric-heading">Confirmed Closure</div>
-          <p class="metric-text">Grievances are verified upon completion, updating student dashboards and alert badges.</p>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ========================================================================
-       4. How It Works: The 4-Step Resolution Workflow
-       ======================================================================== -->
-  <section class="section-wrapper" id="workflow">
-    <div class="landing-container">
-      <div class="section-header-centered">
-        <div class="section-kicker">RESOLUTION WORKFLOW</div>
-        <h2 class="section-title">How campus grievances move from report to resolution</h2>
-        <p class="section-subtitle">
-          No lost paperwork, forgotten emails, or unrecorded verbal complaints. Every report follows a verified, transparent lifecycle.
-        </p>
-      </div>
-
-      <div class="workflow-grid">
-        
-        <!-- Step 1 -->
-        <div class="workflow-card">
-          <div class="workflow-step-num">1</div>
-          <h3>Student Submits Grievance</h3>
-          <p>The student selects the category (IT, Electrical, Facilities, Plumbing), specifies the exact campus location, and describes the issue.</p>
-          <span class="step-badge" style="background:#ffedd5; color:#ea580c;">STATE: PENDING</span>
-        </div>
-
-        <!-- Step 2 -->
-        <div class="workflow-card">
-          <div class="workflow-step-num">2</div>
-          <h3>Administrative Assessment</h3>
-          <p>Campus administrators review the ticket in the centralized management queue, assess severity, and assign inspection priority.</p>
-          <span class="step-badge" style="background:#eff6ff; color:#2563eb;">TRIAGE & REVIEW</span>
-        </div>
-
-        <!-- Step 3 -->
-        <div class="workflow-card">
-          <div class="workflow-step-num">3</div>
-          <h3>Active Remediation & Audit</h3>
-          <p>Maintenance staff are dispatched. Administrators update the ticket status with timestamped remarks, triggering student notification badges.</p>
-          <span class="step-badge" style="background:#ede9fe; color:#7c3aed;">STATE: IN PROGRESS</span>
-        </div>
-
-        <!-- Step 4 -->
-        <div class="workflow-card">
-          <div class="workflow-step-num">4</div>
-          <h3>Verified Ticket Closure</h3>
-          <p>Once repairs are inspected, the ticket is transitioned to Resolved or Closed with full chronological audit records permanently preserved.</p>
-          <span class="step-badge" style="background:#dcfce7; color:#16a34a;">STATE: RESOLVED</span>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ========================================================================
-       5. Platform Capabilities
-       ======================================================================== -->
-  <section class="section-wrapper alt-bg" id="features">
-    <div class="landing-container">
-      <div class="section-header-centered">
-        <div class="section-kicker">PLATFORM CAPABILITIES</div>
-        <h2 class="section-title">Purpose-built for campus institutional governance</h2>
-        <p class="section-subtitle">
-          Engineered with enterprise-grade Java Servlets, strict server-side authorization, and relational database integrity.
-        </p>
-      </div>
-
-      <div class="features-grid">
-        
-        <!-- Capability 1 -->
-        <div class="feature-box">
-          <div class="feature-icon-wrapper icon-emerald">
-            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
-              <polyline points="14 2 14 8 20 8"></polyline>
-              <line x1="16" y1="13" x2="8" y2="13"></line>
-              <line x1="16" y1="17" x2="8" y2="17"></line>
-              <line x1="10" y1="9" x2="8" y2="9"></line>
-            </svg>
-          </div>
-          <h3>Structured Categorization</h3>
-          <p>Pre-configured campus categories ensure issues reach the right facilities and IT personnel without manual sorting delays.</p>
-          <ul class="feature-list">
-            <li>
-              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-              <span>IT & Laboratory Equipment</span>
-            </li>
-            <li>
-              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-              <span>Electrical & Power Systems</span>
-            </li>
-            <li>
-              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-              <span>Campus Premises & Plumbing</span>
-            </li>
-          </ul>
-        </div>
-
-        <!-- Capability 2 -->
-        <div class="feature-box">
-          <div class="feature-icon-wrapper icon-blue">
-            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
-              <circle cx="12" cy="12" r="10"></circle>
-              <polyline points="12 6 12 12 16 14"></polyline>
-            </svg>
-          </div>
-          <h3>Monotonic Sequential IDs</h3>
-          <p>Every ticket receives a persistent formatted identifier (<code>CMP-0000X</code>) managed by database-backed sequences that never reuse deleted IDs.</p>
-          <ul class="feature-list">
-            <li>
-              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-              <span>Concurrency-safe sequence generation</span>
-            </li>
-            <li>
-              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-              <span>No duplicate or regressing ticket numbers</span>
-            </li>
-            <li>
-              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-              <span>Permanent institutional reference</span>
-            </li>
-          </ul>
-        </div>
-
-        <!-- Capability 3 -->
-        <div class="feature-box">
-          <div class="feature-icon-wrapper icon-purple">
-            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M12 20h9"></path>
-              <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path>
-            </svg>
-          </div>
-          <h3>Chronological Timeline Audit</h3>
-          <p>Every administrative remark, priority alteration, and lifecycle transition is permanently recorded in the complaint timeline table.</p>
-          <ul class="feature-list">
-            <li>
-              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-              <span>Timestamped logging with user identity</span>
-            </li>
-            <li>
-              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-              <span>Administrative remarks & inspection notes</span>
-            </li>
-            <li>
-              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-              <span>Immutable resolution audit trail</span>
-            </li>
-          </ul>
-        </div>
-
-        <!-- Capability 4 -->
-        <div class="feature-box">
-          <div class="feature-icon-wrapper icon-orange">
-            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
-              <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
-            </svg>
-          </div>
-          <h3>In-App Notification Center</h3>
-          <p>Real-time unread notification counters in the top navigation header inform students immediately whenever their grievance status advances.</p>
-          <ul class="feature-list">
-            <li>
-              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-              <span>Header bell badge with live unread counter</span>
-            </li>
-            <li>
-              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-              <span>One-click 'Mark All as Read' feature</span>
-            </li>
-            <li>
-              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-              <span>Direct link from alert to complaint details</span>
-            </li>
-          </ul>
-        </div>
-
-        <!-- Capability 5 -->
-        <div class="feature-box">
-          <div class="feature-icon-wrapper icon-dark">
-            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
-            </svg>
-          </div>
-          <h3>Server-Side Session Security</h3>
-          <p>Tomcat <code>HttpSession</code> with HttpOnly cookies, Java security filters, and strict role isolation prevent tampering or unauthorized access.</p>
-          <ul class="feature-list">
-            <li>
-              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-              <span>AuthenticationFilter guards protected paths</span>
-            </li>
-            <li>
-              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-              <span>Students cannot access /admin/* endpoints</span>
-            </li>
-            <li>
-              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-              <span>Server-derived identity prevents ID spoofing</span>
-            </li>
-          </ul>
-        </div>
-
-        <!-- Capability 6 -->
-        <div class="feature-box">
-          <div class="feature-icon-wrapper icon-emerald">
-            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
-              <circle cx="12" cy="7" r="4"></circle>
-            </svg>
-          </div>
-          <h3>Profile & Settings Sync</h3>
-          <p>Students can update their profile information with immediate PostgreSQL database persistence that remains consistent across sessions.</p>
-          <ul class="feature-list">
-            <li>
-              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-              <span>Validated input with user ID from session</span>
-            </li>
-            <li>
-              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-              <span>Instant update across dashboard greetings</span>
-            </li>
-            <li>
-              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-              <span>Persists after logout and fresh logins</span>
-            </li>
-          </ul>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ========================================================================
-       6. Transparency & Security Overview
-       ======================================================================== -->
-  <section class="section-wrapper alt-bg" id="tracking">
-    <div class="landing-container">
-      <div class="section-header-centered">
-        <div class="section-kicker">AUDIT & PLATFORM INTEGRITY</div>
-        <h2 class="section-title">Built on principled institutional governance</h2>
-        <p class="section-subtitle">
-          Ensuring that every reported issue is held to strict operational standards with immutable database audit trails.
-        </p>
-      </div>
-
-      <div class="features-grid">
-        <div class="feature-box">
-          <div class="feature-icon-wrapper icon-dark">
-            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
-              <rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect>
-              <rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect>
-              <line x1="6" y1="6" x2="6.01" y2="6"></line>
-              <line x1="6" y1="18" x2="6.01" y2="18"></line>
-            </svg>
-          </div>
-          <h3>Transactional Consistency</h3>
-          <p>All database operations execute within strict ACID-compliant transactions on Supabase PostgreSQL. Status updates and timeline entries commit atomically or roll back cleanly.</p>
-        </div>
-
-        <div class="feature-box">
-          <div class="feature-icon-wrapper icon-emerald">
-            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
-            </svg>
-          </div>
-          <h3>Role-Based Authorization</h3>
-          <p>Security is enforced in Java Servlets on the server side, not merely in the browser UI. Students attempting to call administrative delete or status endpoints receive HTTP 403 Forbidden.</p>
-        </div>
-
-        <div class="feature-box">
-          <div class="feature-icon-wrapper icon-blue">
-            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
-              <circle cx="12" cy="12" r="10"></circle>
-              <polyline points="12 6 12 12 16 14"></polyline>
-            </svg>
-          </div>
-          <h3>Persistent ID Tracking</h3>
-          <p>Complaint ticket IDs are generated via dedicated database sequences. Even if a ticket is removed by administrators, deleted IDs are never reused, preserving sequence integrity.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========================================================================
-       8. Pre-Footer Call to Action Banner
-       ======================================================================== -->
-  <section class="cta-banner-section">
-    <div class="landing-container">
-      <div class="cta-banner-card">
-        <h2>Ready to access your campus workspace?</h2>
-        <p>
-          Sign in with your registered college email address to submit a grievance, check ticket milestones, or manage institutional maintenance operations.
-        </p>
-        <div class="cta-button-row">
-          <a href="login.html" class="btn-cta-portal" id="ctaPortalBtn">
-            <span>Sign In to Portal</span>
-            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
-              <line x1="5" y1="12" x2="19" y2="12"></line>
-              <polyline points="12 5 19 12 12 19"></polyline>
-            </svg>
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========================================================================
-       9. Comprehensive, Considered Footer
-       ======================================================================== -->
-  <footer class="landing-footer">
-    <div class="landing-container">
-      <div class="footer-grid">
-        
-        <!-- Column 1: Brand & Purpose -->
-        <div class="footer-col-brand">
-          <h3>
-            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#10b981" stroke-width="2.2">
-              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
-              <polyline points="14 2 14 8 20 8"></polyline>
-              <path d="M9 15l2 2 4-4"></path>
-            </svg>
-            <span>Complaint Desk</span>
-          </h3>
-          <p>
-            An official institutional grievance redressal system providing transparent communication, status tracking, and accountability for students and campus administration.
-          </p>
-          <div class="footer-institution-badge">
-            <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 14 14"></polyline></svg>
-            <span>Campus Redressal Framework</span>
-          </div>
-        </div>
-
-        <!-- Column 2: Navigation Links -->
-        <div class="footer-col">
-          <h4>Platform Navigation</h4>
-          <ul class="footer-links">
-            <li><a href="#top">Back to Top</a></li>
-            <li><a href="#workflow">Resolution Workflow</a></li>
-            <li><a href="#features">Platform Capabilities</a></li>
-            <li><a href="#tracking">Audit & Security</a></li>
-          </ul>
-        </div>
-
-        <!-- Column 3: Portal Access -->
-        <div class="footer-col">
-          <h4>Portal Access</h4>
-          <ul class="footer-links">
-            <li><a href="login.html">Sign In to Account</a></li>
-            <li><a href="login.html">Campus Portal Access</a></li>
-          </ul>
-        </div>
-
-        <!-- Column 4: System Architecture -->
-        <div class="footer-col">
-          <h4>Technical Foundation</h4>
-          <div class="footer-system-status">
-            <div class="footer-status-row">
-              <span class="footer-status-dot"></span>
-              <span>Backend Operational</span>
-            </div>
-            <p style="font-size:12px; color:#94a3b8; line-height:1.5;">
-              Jakarta Servlets &bull; Apache Tomcat 10.1 &bull; PostgreSQL on Supabase with connection pooling and session security.
-            </p>
-          </div>
-        </div>
-
-      </div>
-
-      <!-- Bottom Row: Copyright & Disclosures -->
-      <div class="footer-bottom-row">
-        <div class="footer-copyright">
-          &copy; 2026 Complaint Desk &mdash; College Grievance Management System. All rights reserved.
-        </div>
-        <div class="footer-credits">
-          <span>Role-Isolated Architecture</span>
-          <span>&bull;</span>
-          <span>PostgreSQL Powered</span>
-          <span>&bull;</span>
-          <span>Institutional Accountability</span>
-        </div>
+      <div class="footer-right">
+        <a href="#campus-map" class="footer-link">Campus map</a>
+        <a href="login.html" class="footer-link footer-login">Log in</a>
+        <span class="footer-copy">&copy; 2026 Complaint Desk</span>
       </div>
     </div>
   </footer>
 
-  <!-- ========================================================================
-       10. Smooth Scroll & Mobile Nav Script
-       ======================================================================== -->
   <script>
-    // Mobile navigation toggle
-    const mobileToggle = document.getElementById("mobileNavToggle");
-    const navLinks = document.getElementById("navLinks");
+    (function () {
+      var prefersReduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-    if (mobileToggle && navLinks) {
-      mobileToggle.addEventListener("click", function () {
-        navLinks.classList.toggle("mobile-open");
-      });
+      var siteNav = document.getElementById("siteNav");
+      function updateNavScroll() {
+        if (siteNav) siteNav.classList.toggle("is-scrolled", window.scrollY > 10);
+      }
+      updateNavScroll();
+      window.addEventListener("scroll", updateNavScroll, { passive: true });
 
-      // Close mobile menu when an anchor link is clicked
-      navLinks.querySelectorAll("a").forEach(link => {
-        link.addEventListener("click", () => {
-          navLinks.classList.remove("mobile-open");
+      var issues = {
+        admin: {
+          id: "CMP-00042",
+          status: "IN PROGRESS",
+          statusClass: "stamp stamp-progress",
+          spot: "Admin & Counter Office",
+          prio: "High",
+          prioClass: "prio-stamp prio-high",
+          title: "Token display screen frozen at counter two",
+          loc: "Front Desk, Window 2",
+          cat: "Equipment",
+          fill: 0.66,
+          avatar: "S",
+          by: "Staff update",
+          time: "11:42",
+          note: "Technician checking the HDMI splitter behind counter two.",
+          pin: [220, 48]
+        },
+        canteen: {
+          id: "CMP-00046",
+          status: "PENDING",
+          statusClass: "stamp stamp-pending",
+          spot: "Canteen",
+          prio: "Urgent",
+          prioClass: "prio-stamp prio-urgent",
+          title: "Drinking water cooler leaking near billing desk",
+          loc: "Main Seating Hall",
+          cat: "Plumbing",
+          fill: 0.2,
+          avatar: "R",
+          by: "Student report",
+          time: "13:05",
+          note: "Waiting for campus maintenance to inspect the drain pipe.",
+          pin: [568, 48]
+        },
+        buildingA: {
+          id: "CMP-00048",
+          status: "SUBMITTED",
+          statusClass: "stamp stamp-submitted",
+          spot: "Building A",
+          prio: "Medium",
+          prioClass: "prio-stamp prio-medium",
+          title: "Projector flickering during morning classes",
+          loc: "Floor 2, Room 206",
+          cat: "Lab & AV",
+          fill: 0.42,
+          avatar: "M",
+          by: "Office queue",
+          time: "09:40",
+          note: "Logged for AV check between afternoon lecture slots.",
+          pin: [220, 250]
+        },
+        buildingC: {
+          id: "CMP-00039",
+          status: "RESOLVED",
+          statusClass: "stamp stamp-resolved",
+          spot: "Building C",
+          prio: "Low",
+          prioClass: "prio-stamp prio-low",
+          title: "Corridor tube light replaced outside Room 108",
+          loc: "Ground Floor East",
+          cat: "Lighting",
+          fill: 1,
+          avatar: "E",
+          by: "Resolved note",
+          time: "16:18",
+          note: "Installed a new LED tube and confirmed steady lighting.",
+          pin: [568, 250]
+        }
+      };
+
+      var mapPin = document.getElementById("mapPin");
+      var card = document.getElementById("claimCard");
+      var buildings = document.querySelectorAll(".map-building");
+      var chips = document.querySelectorAll(".bld-chip");
+
+      function selectBuilding(key) {
+        var d = issues[key];
+        if (!d) return;
+
+        buildings.forEach(function (g) {
+          var active = g.getAttribute("data-building") === key;
+          g.classList.toggle("is-active", active);
+          g.setAttribute("aria-pressed", active ? "true" : "false");
+        });
+        chips.forEach(function (c) {
+          var active = c.getAttribute("data-building") === key;
+          c.classList.toggle("is-active", active);
+          c.setAttribute("aria-selected", active ? "true" : "false");
+        });
+
+        if (mapPin) {
+          mapPin.setAttribute("transform", "translate(" + d.pin[0] + " " + d.pin[1] + ")");
+        }
+
+        if (card) {
+          card.classList.add("is-swapping");
+          window.setTimeout(function () {
+            document.getElementById("slipId").textContent = d.id;
+            var st = document.getElementById("slipStatus");
+            st.className = d.statusClass;
+            st.textContent = d.status;
+            document.getElementById("slipSpot").textContent = d.spot;
+            var pr = document.getElementById("slipPrio");
+            pr.className = d.prioClass;
+            pr.textContent = d.prio;
+            document.getElementById("slipTitle").textContent = d.title;
+            document.getElementById("slipLoc").textContent = d.loc;
+            document.getElementById("slipCat").textContent = d.cat;
+            document.getElementById("slipFill").style.transform = "scaleX(" + d.fill + ")";
+            document.getElementById("slipAvatar").textContent = d.avatar;
+            document.getElementById("slipBy").textContent = d.by;
+            document.getElementById("slipTime").textContent = d.time;
+            document.getElementById("slipNote").textContent = d.note;
+            card.classList.remove("is-swapping");
+          }, prefersReduced ? 0 : 120);
+        }
+      }
+
+      buildings.forEach(function (g) {
+        g.addEventListener("click", function () { selectBuilding(g.getAttribute("data-building")); });
+        g.addEventListener("keydown", function (e) {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            selectBuilding(g.getAttribute("data-building"));
+          }
         });
       });
-    }
 
-    // Smooth scroll offset handling for sticky navbar
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-      anchor.addEventListener("click", function (e) {
-        const targetId = this.getAttribute("href");
-        if (targetId === "#") return;
-        const targetEl = document.querySelector(targetId);
-        if (targetEl) {
-          e.preventDefault();
-          const navHeight = document.querySelector(".landing-navbar").offsetHeight || 74;
-          const elementPosition = targetEl.getBoundingClientRect().top + window.pageYOffset;
-          const offsetPosition = elementPosition - navHeight;
-
-          window.scrollTo({
-            top: offsetPosition,
-            behavior: "smooth"
-          });
-        }
+      chips.forEach(function (c) {
+        c.addEventListener("click", function () { selectBuilding(c.getAttribute("data-building")); });
       });
-    });
+    })();
   </script>
 </body>
 </html>

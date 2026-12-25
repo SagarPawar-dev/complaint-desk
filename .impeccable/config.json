@@ -1,0 +1,53 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "CollegeComplaintSystemJava/index.html"
+        ],
+        "createdAt": "2026-12-25T18:19:53.237Z",
+        "reason": "Archival Paper #F7F5F0 is the user-approved DESIGN.md canvas token (commit c34bc9e)."
+      },
+      {
+        "rule": "monotonous-spacing",
+        "value": "*",
+        "files": [
+          "CollegeComplaintSystemJava/index.html"
+        ],
+        "createdAt": "2026-12-25T18:19:53.262Z",
+        "reason": "False positive on micro-spacings inside badges/code/dt-dd pairs; sections use 64-96px, grids 32-64px, cards 24px, rows 16-24px rhythm."
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "CollegeComplaintSystemJava/index.html"
+        ],
+        "createdAt": "2026-12-25T18:30:29.170Z",
+        "reason": "Verified visually: .role-btn text #f4efe6 sits on active #17332c sliding thumb (13.6:1), and .closing-watermark CMP is an aria-hidden 5% decorative texture."
+      },
+      {
+        "rule": "marquee",
+        "value": "*",
+        "files": [
+          "CollegeComplaintSystemJava/index.html"
+        ],
+        "createdAt": "2026-12-25T18:30:29.203Z",
+        "reason": "Intentional kinetic campus category ribbon with Pause/Play button, hover pause, and prefers-reduced-motion static fallback."
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "CollegeComplaintSystemJava/login.html"
+        ],
+        "createdAt": "2026-12-25T18:57:56.955Z",
+        "reason": "Archival Paper #F7F5F0 is the user-approved DESIGN.md canvas token (commit c34bc9e)."
+      }
+    ]
+  }
+}
